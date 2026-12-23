@@ -46,14 +46,14 @@
     ],
     "start": {
       "chapter": 0,
-      "time": 6.33
+      "time": 0
     },
-    "lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAAAQAwCdASoYABAAPrVInkmnJCKhMAgA4BaJaQC7AC0HagAA/vPEOHxgy2WAeQzgAAA=",
+    "lqip": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoYABAAPu1iqU2ppaOiMAgBMB2JaQAAetCiQAD+8JGn5xsd4l1BwAAA",
     "lqipMobile": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACwBQCdASoYADAAPrVSnkunJSKhqrgMAOAWiWkACB3hSO7f7boSiZLEl6mvOrpBbJ7xG73Nc/AA/vcFUOU2RkVFxcAkRhJzJd/Rlbk9PLHbC3DZaiwBc7yOI7SdFXbL6WYiaKs1l1QLsjOxxzQWKwySXsAhjFZPuH4ONBMW/n4Bbl1Y7coW5l/E4U55EcsYeayZpb1blMASTsePU/dQLMnbQb6HetoYSAcwnABs/Y9ax9/bot0RxGvc7UPtTsEHttpGs+lFYpaJY5pd4L7DPpiv1aC8jgAAAAA=",
     "statusBg": "rgb(246 246 244)",
     "statusBar": true,
     "phoneAspect": "786 / 1596",
-    "version": "mwfv5i0c"
+    "version": "mxzeh2bd"
   },
   "oncora": {
     "chapters": [
@@ -181,7 +181,7 @@
         "id": "buying",
         "label": "Buying",
         "duration": 0,
-        "mobileDuration": 20.67
+        "mobileDuration": 20.77
       },
       {
         "id": "selling",
@@ -195,10 +195,10 @@
       "time": 0
     },
     "lqip": null,
-    "lqipMobile": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4IEABAACwBwCdASoYADQAPrVEnEmnI6KhMBgN+OAWiWMAw3MuwHiaCC/tNR9eg8UuC+RbO2iKsJJwFkV++SS7Vbz7hpKnB4AcTAyAAP7pxgdRh+78tkF/9440k2tuz0ypRut2iAJbdsRsKRBtKUIg6cwXI5BdEyI80t//bp6GTAQzDmHHvCc56kUkf78/t07me8zPv1BdtEvxfEc7ENQFGR1Okh594yJcLwg1UW2eywNVvqOoj7eqs8brRi4bvp0QXPxotqX02/NhufVqG0/MNqFNVb/O19XtMkICYrP/+adVVHm5OKd45xo4+fTIyOAP5gUaca69ndhl8XQLn34Qul3cT1o0mtyOCCZgsZPxIGgx/xUn8PAeK7u0Fsd3D9KmjwRaKeXaeUqupcbuxnEgOG+rJXtIl1OeTYfxAPXziDw7PQAAAA==",
-    "statusBg": "rgb(41 39 53)",
+    "lqipMobile": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAACwBwCdASoYADQAPrVEnEmnI6KhMBgN+OAWiWMAuwMsHgBVHZvowYoAtJGmd+9oS6mGL0P1Er9+DmyUx3iIuP/fZaDv7HwAAP7o3iJ6+2woYZn3FlT4n/5bvubTdmHmntt3bPoNjGavaG6qZiu8SeE7XsAZmy3bwOzcqvqHT9bUKxxlUZ/sXxTVfbu3lNlRfwMFtzza/F8RTsQ1OcD5UFHF9Jtj8SPBLbUJC460h0aufAVhBfOK8EEvrnTgCoQAt4nlqXu53B19JmOblIaPbbz68zpFbLrOYxeRTxaYKh7B2XTJ4ohN2U69aWCQqLPTEh2p2wzmmTXG7mmApxvMPsJOz7V2pGeHVVBwatPiwGkJDWOeZd94qkhixqylF4wAeRV1Ljd1xAquEucZJ6ZRNfcS3N+w9LaqEJduAAAA",
+    "statusBg": "rgb(42 40 54)",
     "statusBar": false,
     "phoneAspect": "588 / 1278",
-    "version": "mwmfu42x"
+    "version": "mxzeeqs9"
   }
 }

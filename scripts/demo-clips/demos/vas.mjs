@@ -17,7 +17,7 @@ const tab = (p, name) => p.locator('[role=tab], button, a').filter({ hasText: ne
 
 export default {
   url: 'https://demo.joseyandco.com',
-  poster: { chapter: 'reconcile', at: 0.45 },
+  poster: { chapter: 'reconcile', at: 0 },
   chapters: [
     {
       id: 'reconcile',
