@@ -3,6 +3,7 @@
 import gridmerge from '../assets/gallery/gridmerge.webp';
 import oncora from '../assets/gallery/oncora.webp';
 import moonleaf from '../assets/gallery/moonleaf.webp';
+import deckle from '../assets/gallery/deckle.webp';
 
 export interface ProjectShot {
   src: string;
@@ -34,6 +35,12 @@ export const projectMedia: Record<string, ProjectShot> = {
     width: 1280,
     height: 800,
     alt: 'Grantit applications board and spending-by-category chart for a demo nonprofit',
+  },
+  deckle: {
+    src: deckle.src,
+    width: deckle.width,
+    height: deckle.height,
+    alt: 'Deckle on Windows: scan options, the page list and a scanned invoice open in the editor',
   },
   'vas-inventory-platform': {
     src: '/vas-demo/new/unreconciled-dashboard.jpg',
